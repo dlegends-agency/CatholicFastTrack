@@ -19,6 +19,8 @@ export default function App() {
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/blog/:slug" element={<BlogPostPage />} />
         <Route path="/report-audit" element={<ReportAuditPage />} />
+        {/* Unknown URLs used to render a blank page; send them home instead. */}
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
       <CookieBanner />
     </BrowserRouter>
