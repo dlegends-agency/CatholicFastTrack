@@ -40,6 +40,8 @@ export default function BlogPostPage() {
           </section>
           <section className="container">
             <p className="legal-back blog-back">
+              <Link to="/autophagy-calculator">Estimate your autophagy window</Link> ·{' '}
+              <Link to="/catholic-fasting-rules">Catholic Fasting Rules</Link> ·{' '}
               <Link to="/blog">← Back to blog</Link>
             </p>
           </section>
@@ -111,6 +113,8 @@ export default function BlogPostPage() {
             )}
 
             <p className="legal-back blog-back">
+              <Link to="/autophagy-calculator">Estimate your autophagy window</Link> ·{' '}
+              <Link to="/catholic-fasting-rules">Catholic Fasting Rules</Link> ·{' '}
               <Link to="/blog">← Back to blog</Link>
             </p>
           </div>

@@ -1,0 +1,27 @@
+# Catholic FastTrack
+
+> Catholic fasting tracker focused on autophagy — uniting Lent, Friday abstinence, and prayer intentions with personalized cellular renewal timeline estimates.
+
+- Website: https://catholicfasting.com/
+- Contact: team@digitallegendsagency.com
+- iOS App Store: https://apps.apple.com/ph/app/catholic-fasting-tracker/id6759359112
+- Android Google Play: https://play.google.com/store/apps/details?id=com.digitallegends.catholicautophagy
+
+## Key Pages
+- Home & App Overview: https://catholicfasting.com/
+- Free Catholic Autophagy Fasting Calculator: https://catholicfasting.com/autophagy-calculator
+- Catholic Fasting Rules (Lent & Fridays + Autophagy): https://catholicfasting.com/catholic-fasting-rules
+- Blog Index: https://catholicfasting.com/blog
+- What Autophagy Means During Lent: https://catholicfasting.com/blog/autophagy-during-lent
+- Building a Friday Fasting Rhythm: https://catholicfasting.com/blog/friday-fasting-rhythm
+- Prayer Intentions While You Fast: https://catholicfasting.com/blog/prayer-intention-while-fasting
+- How to Read Your Autophagy Timeline: https://catholicfasting.com/blog/reading-your-autophagy-timeline
+- Water, Rest, and Gentle Movement During a Fast: https://catholicfasting.com/blog/water-rest-during-fast
+- Offering Your Fast: From Timer to Sacrifice: https://catholicfasting.com/blog/offering-your-fast
+- Contact: https://catholicfasting.com/contact
+- Privacy Policy: https://catholicfasting.com/privacy-policy
+- Terms & Conditions: https://catholicfasting.com/terms-and-conditions
+
+## Disclaimers
+- Autophagy timelines and calculator outputs are educational estimates only, not medical advice. Users should consult a doctor before fasting, especially if pregnant, nursing, minor, or managing health conditions.
+- Catholic FastTrack is a personal companion and does not replace pastoral guidance, diocesan norms, or Catholic Church teaching.

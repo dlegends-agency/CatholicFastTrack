@@ -55,6 +55,8 @@ export default function BlogPage() {
           </div>
 
           <p className="legal-back blog-back">
+            <Link to="/autophagy-calculator">Try the Autophagy Calculator</Link> ·{' '}
+            <Link to="/catholic-fasting-rules">Catholic Fasting Rules</Link> ·{' '}
             <Link to="/">← Back to home</Link>
           </p>
         </section>

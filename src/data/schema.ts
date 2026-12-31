@@ -212,3 +212,82 @@ export function webPageSchema(opts: {
     ]),
   )
 }
+
+export function autophagyCalculatorSchema(): JsonLd {
+  const url = absoluteUrl('/autophagy-calculator')
+  return wrap(
+    {
+      '@type': 'WebApplication',
+      '@id': `${url}#calculator`,
+      name: 'Catholic Autophagy Fasting Calculator',
+      url,
+      applicationCategory: 'HealthApplication',
+      operatingSystem: 'Web',
+      isAccessibleForFree: true,
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+      description:
+        'Educational Catholic fasting and autophagy stage calculator estimating ketosis and cellular renewal windows paired with prayer intentions.',
+      publisher: { '@id': `${SITE_URL}/#organization` },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'Are the autophagy calculator estimates medical advice?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'No. The stages and timelines shown by the calculator are general educational estimates based on typical fasting physiology, not personalized medical advice. Always talk to your doctor before starting or changing a fasting routine.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How much do the calculator and Catholic FastTrack cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The autophagy calculator on catholicfasting.com is free with no signup, and Catholic FastTrack is free to download on iOS and Android.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How is Catholic FastTrack different from a regular fasting timer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Catholic FastTrack pairs your personalized autophagy timeline and schedule generator (12:12 to 20:4) with Catholic prayer intentions, hydration goals, and Lent and Friday rhythm.',
+          },
+        },
+      ],
+    },
+    breadcrumb([
+      { name: 'Home', path: '/' },
+      { name: 'Autophagy Calculator', path: '/autophagy-calculator' },
+    ]),
+  )
+}
+
+export function catholicFastingRulesSchema(): JsonLd {
+  const url = absoluteUrl('/catholic-fasting-rules')
+  return wrap(
+    {
+      '@type': 'Article',
+      '@id': `${url}#article`,
+      headline: 'Catholic Fasting Rules for Lent & Fridays (Plus How Autophagy Fits)',
+      description:
+        'Plain-English guide to Catholic Ash Wednesday, Good Friday, and Lenten Friday fasting and abstinence norms, exemptions, and how autophagy timelines fit alongside prayer.',
+      mainEntityOfPage: url,
+      image: `${SITE_URL}/images/hero-phones.png`,
+      datePublished: '2026-12-30',
+      dateModified: '2026-12-30',
+      author: { '@type': 'Organization', name: SITE_NAME },
+      publisher: {
+        '@type': 'Organization',
+        name: SITE_NAME,
+        logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png` },
+      },
+    },
+    breadcrumb([
+      { name: 'Home', path: '/' },
+      { name: 'Catholic Fasting Rules', path: '/catholic-fasting-rules' },
+    ]),
+  )
+}

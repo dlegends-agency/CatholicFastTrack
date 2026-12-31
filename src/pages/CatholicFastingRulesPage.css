@@ -1,0 +1,37 @@
+.rules-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 24px 0 32px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  background: var(--card-bg);
+}
+
+.rules-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.rules-table th,
+.rules-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.rules-table th {
+  font-weight: 700;
+  color: var(--text-primary);
+  background: var(--section-bg-alt);
+}
+
+.rules-table td {
+  color: var(--text-secondary);
+}
+
+.rules-table tr:last-child td {
+  border-bottom: none;
+}

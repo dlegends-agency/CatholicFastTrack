@@ -15,6 +15,18 @@ export const pageMeta = {
       'CatholicFastTrack – Catholic fasting tracker focused on autophagy. Track Lent, Fridays, and intentional fasts with personalized cellular healing timelines.',
     path: '/',
   },
+  autophagyCalculator: {
+    title: 'Catholic Autophagy Fasting Calculator | When Repair Starts',
+    description:
+      'Find out when autophagy starts with our educational calculator. As you pair your fast with prayer, see each fasting stage free on iOS and Android.',
+    path: '/autophagy-calculator',
+  },
+  catholicFastingRules: {
+    title: 'Catholic Fasting Rules for Lent, Fridays & Autophagy',
+    description:
+      'Ash Wednesday, Good Friday & Friday meatless rules plus autophagy timing. As you plan, keep your Lenten promise with calm peace. Not medical advice.',
+    path: '/catholic-fasting-rules',
+  },
   blog: {
     title: 'Catholic Fasting Blog | Catholic FastTrack',
     description:
@@ -42,6 +54,12 @@ export const pageMeta = {
     title: 'SEO & Site Audit Report | Catholic FastTrack',
     description: 'Internal SEO and site audit report for Catholic Fasting / Catholic FastTrack.',
     path: '/report-audit',
+    noindex: true,
+  },
+  notFound: {
+    title: 'Page Not Found | Catholic FastTrack',
+    description: 'The requested page could not be found on Catholic FastTrack.',
+    path: '/404',
     noindex: true,
   },
 } as const satisfies Record<string, PageMetaEntry>
