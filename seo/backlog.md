@@ -9,12 +9,13 @@ Ordered by expected app downloads per hour of work.
    - Query: `catholic autophagy fasting calculator` / `when does autophagy start`. Works with zero signup, BTB copy + medical/Church disclaimers, linked from Header, Footer, Home (`DayTimeline`/`AppFeatures`), and `/catholic-fasting-rules`.
 3. **[SHIPPED IN PR] Pillar Guide: `/catholic-fasting-rules` ("Catholic Fasting Rules for Lent & Fridays")**
    - Query: `catholic fasting rules lent and fridays` / `ash wednesday and good friday fasting rules`. Covers fasting vs abstinence, age limits, exemptions, USCCB Friday note, and how autophagy windows fit alongside Church norms.
+4. **[SHIPPED IN PR (2026-12-31)] Comparison Page: `/zero-alternative` ("Catholic Alternative to the Zero Fasting App")**
+   - Query: `zero fasting app alternative for catholics`. Fair, sourced, dated (2026-12-31) comparison of Zero vs Catholic FastTrack vs Decrease vs Catholic Fasting, BTB voice, `Article` + `FAQPage` + `BreadcrumbList` JSON-LD, sitemap/llms.txt, 4+ internal links, and social drafts.
 
 ## Next Queue (High Priority)
-4. **Comparison Page: `/zero-alternative` ("Catholic Alternative to the Zero Fasting App")** — Query: `zero fasting app alternative for catholics`. Fair comparison (Zero vs Catholic FastTrack vs Decrease vs LiveTheFast, sourced & dated).
-5. **Expand thin blog posts (`src/data/blogPosts.ts`)** — Currently ~150–180 words each; expand all 6 posts to 600–900 words with practical Lent/Friday guidance, internal links to `/autophagy-calculator` and `/catholic-fasting-rules`, and BTB voice.
+5. **Expand thin blog posts (`src/data/blogPosts.ts`)** — Currently ~150–180 words each; expand all 6 posts to 600–900 words with practical Lent/Friday guidance, internal links to `/autophagy-calculator`, `/catholic-fasting-rules`, and `/zero-alternative`, and BTB voice.
 6. **Comparison Roundup: `/blog/best-catholic-fasting-apps`** — Query: `best catholic fasting app` (Catholic FastTrack vs Catholic Fasting vs Decrease vs LiveTheFast).
-7. **Image optimization + true 1200×630 OG image** — Compress `public/images/catholic-hero-bg.png` (2.0 MB -> WebP/compressed < 300 KB) and `download-devices.png` / `hero-phones.png`; create dedicated `1200x630` share card.
+7. **Image optimization + true 1200×630 OG image** — Compress `public/images/catholic-hero-bg.png` (2.0 MB -> WebP/compressed < 300 KB), `public/images/blog/*.png` (1.7–2.1 MB each), and `download-devices.png` / `hero-phones.png`; create dedicated `1200x630` share card.
 
 ## Blocked on Owner / Infra (Cy / Kevin)
 - **Cloudflare `www` -> apex 301 redirect** (`https://www.catholicfasting.com/` returns HTTP 522).

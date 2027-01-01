@@ -8,6 +8,7 @@ import {
   contactSchema,
   homeSchema,
   webPageSchema,
+  zeroAlternativeSchema,
   type JsonLd,
 } from './schema'
 import { DEFAULT_OG_IMAGE } from './site'
@@ -29,6 +30,7 @@ export function getPrerenderPaths(): string[] {
     '/',
     '/autophagy-calculator',
     '/catholic-fasting-rules',
+    '/zero-alternative',
     '/blog',
     ...Object.keys(blogPageMeta).map((slug) => `/blog/${slug}`),
     '/contact',
@@ -88,6 +90,13 @@ export function getRouteHead(pathname: string): RouteHead {
       ...pageMeta.catholicFastingRules,
       ogType: 'article',
       jsonLd: catholicFastingRulesSchema(),
+    })
+  }
+  if (clean === '/zero-alternative') {
+    return makeHead({
+      ...pageMeta.zeroAlternative,
+      ogType: 'article',
+      jsonLd: zeroAlternativeSchema(),
     })
   }
   if (clean === '/blog') {

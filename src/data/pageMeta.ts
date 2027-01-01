@@ -27,6 +27,12 @@ export const pageMeta = {
       'Ash Wednesday, Good Friday & Friday meatless rules plus autophagy timing. As you plan, keep your Lenten promise with calm peace. Not medical advice.',
     path: '/catholic-fasting-rules',
   },
+  zeroAlternative: {
+    title: 'Catholic Alternative to the Zero Fasting App | Catholic FastTrack',
+    description:
+      'As you compare Zero vs Catholic FastTrack for Lent and Fridays, picture keeping your vow with prayer intentions and autophagy timelines free on iOS and Android.',
+    path: '/zero-alternative',
+  },
   blog: {
     title: 'Catholic Fasting Blog | Catholic FastTrack',
     description:

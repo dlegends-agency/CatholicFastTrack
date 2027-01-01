@@ -105,7 +105,12 @@ export default function CatholicFastingRulesPage() {
             </p>
 
             <h2>Catholic Fasting &amp; Abstinence Rules at a Glance</h2>
-            <div className="rules-table-wrap">
+            <div
+              className="rules-table-wrap"
+              tabIndex={0}
+              role="region"
+              aria-label="Catholic fasting and abstinence rules table"
+            >
               <table className="rules-table">
                 <thead>
                   <tr>
@@ -270,6 +275,9 @@ export default function CatholicFastingRulesPage() {
               <div className="calc-links">
                 <Link to="/autophagy-calculator">
                   Try the Free Autophagy Fasting Calculator
+                </Link>
+                <Link to="/zero-alternative">
+                  Catholic Alternative to the Zero Fasting App
                 </Link>
                 <Link to="/blog/autophagy-during-lent">What Autophagy Means During Lent</Link>
                 <Link to="/blog/friday-fasting-rhythm">Building a Friday Fasting Rhythm</Link>

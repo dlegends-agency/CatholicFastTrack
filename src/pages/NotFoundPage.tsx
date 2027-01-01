@@ -44,6 +44,11 @@ export default function NotFoundPage() {
                 </Link>
               </li>
               <li>
+                <Link to="/zero-alternative">
+                  Catholic Alternative to the Zero Fasting App
+                </Link>
+              </li>
+              <li>
                 <Link to="/blog">Catholic Fasting Blog</Link>
               </li>
               <li>

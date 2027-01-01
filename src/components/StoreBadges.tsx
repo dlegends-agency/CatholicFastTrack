@@ -1,14 +1,15 @@
+import { APP_STORE_URL, PLAY_STORE_URL } from '../data/site'
 import './StoreBadges.css'
 
 const badges = [
   {
-    href: 'https://play.google.com/store/apps/details?id=com.digitallegends.catholicautophagy',
+    href: PLAY_STORE_URL,
     label: 'Get it on Google Play',
     store: 'Google Play',
     kicker: 'GET IT ON',
   },
   {
-    href: 'https://apps.apple.com/ph/app/catholic-fasting-tracker/id6759359112',
+    href: APP_STORE_URL,
     label: 'Download on the App Store',
     store: 'App Store',
     kicker: 'Download on the',

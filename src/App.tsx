@@ -3,6 +3,7 @@ import CookieBanner from './components/CookieBanner'
 import HomePage from './pages/HomePage'
 import AutophagyCalculatorPage from './pages/AutophagyCalculatorPage'
 import CatholicFastingRulesPage from './pages/CatholicFastingRulesPage'
+import ZeroAlternativePage from './pages/ZeroAlternativePage'
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage'
 import TermsConditionsPage from './pages/TermsConditionsPage'
 import ContactPage from './pages/ContactPage'
@@ -18,6 +19,7 @@ export function AppRoutes() {
         <Route path="/" element={<HomePage />} />
         <Route path="/autophagy-calculator" element={<AutophagyCalculatorPage />} />
         <Route path="/catholic-fasting-rules" element={<CatholicFastingRulesPage />} />
+        <Route path="/zero-alternative" element={<ZeroAlternativePage />} />
         <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
         <Route path="/terms-and-conditions" element={<TermsConditionsPage />} />
         <Route path="/contact" element={<ContactPage />} />

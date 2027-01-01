@@ -291,3 +291,59 @@ export function catholicFastingRulesSchema(): JsonLd {
     ]),
   )
 }
+
+export function zeroAlternativeSchema(): JsonLd {
+  const url = absoluteUrl('/zero-alternative')
+  return wrap(
+    {
+      '@type': 'Article',
+      '@id': `${url}#article`,
+      headline: 'Catholic Alternative to the Zero Fasting App',
+      description:
+        'Fair comparison of Zero vs Catholic FastTrack, Decrease, and Catholic Fasting as of December 31, 2026 — uniting Catholic prayer intentions with personalized autophagy timelines.',
+      mainEntityOfPage: url,
+      image: `${SITE_URL}/images/hero-phones.png`,
+      datePublished: '2026-12-31',
+      dateModified: '2026-12-31',
+      author: { '@type': 'Organization', name: SITE_NAME },
+      publisher: {
+        '@type': 'Organization',
+        name: SITE_NAME,
+        logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png` },
+      },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'How does the cost compare between Zero and Catholic FastTrack?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "As of December 31, 2026, Zero's free tier tracks one rolling week of data, while Zero Plus costs $9.99/month or $89.99/year USD (with a 7-day free trial or $4.99 first-month intro for new subscribers). Catholic FastTrack is free to download on iOS and Android (with optional in-app purchases/subscriptions managed via Apple or Google), and its web Autophagy Calculator at /autophagy-calculator is free with zero signup. Decrease is also free to download and try.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can I switch from Zero to Catholic FastTrack for Lent and Friday abstinence?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. Because Zero lacks Catholic prayer intentions and the Lent, Ash Wednesday, Good Friday, and Friday abstinence rhythm, Catholic FastTrack lets you attach a Spiritual Intention to Lent, Friday, or custom 12:12-20:4 fasts and optionally sync with your device calendar.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is Catholic FastTrack medical advice or official Church teaching?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'No. Catholic FastTrack provides educational estimates only, not medical advice. Talk to a doctor before fasting, especially if you are pregnant, nursing, a minor, or managing a chronic illness. It is a personal companion and does not replace Church teaching or pastoral guidance.',
+          },
+        },
+      ],
+    },
+    breadcrumb([
+      { name: 'Home', path: '/' },
+      { name: 'Zero Fasting App Alternative', path: '/zero-alternative' },
+    ]),
+  )
+}

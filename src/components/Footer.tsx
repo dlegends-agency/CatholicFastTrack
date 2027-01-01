@@ -11,6 +11,7 @@ const footerLinks = {
   ],
   explore: [
     { label: 'Catholic Fasting Rules', to: '/catholic-fasting-rules' },
+    { label: 'Zero App Alternative', to: '/zero-alternative' },
     { label: 'Why Us', href: '/#why-us' },
     { label: 'FAQ', href: '/#faq' },
     { label: 'Blog', to: '/blog' },

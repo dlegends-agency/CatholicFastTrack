@@ -405,6 +405,9 @@ export default function AutophagyCalculatorPage() {
                 <Link to="/catholic-fasting-rules">
                   Read Catholic Fasting Rules for Lent &amp; Fridays
                 </Link>
+                <Link to="/zero-alternative">
+                  Catholic Alternative to the Zero Fasting App
+                </Link>
                 <Link to="/blog/reading-your-autophagy-timeline">
                   How to Read Your Autophagy Timeline
                 </Link>
