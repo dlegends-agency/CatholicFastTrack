@@ -1,3 +1,5 @@
+import { CONTACT_EMAIL } from '../data/site'
+
 // Data disclosure for the Catholic FastTrack app and this website.
 // Source of truth: the app's package.json / app.config.js and the shared backend
 // (AutophagyApp origin/main, checked 2026-12-22). Update this list when an SDK changes.
@@ -110,7 +112,7 @@ export default function AppDataDisclosure() {
             </p>
             <p>
               For any other privacy question or request, email{' '}
-              <a href="mailto:hello@catholicfasttrack.com">hello@catholicfasttrack.com</a>.
+              <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
             </p>
     </>
   )

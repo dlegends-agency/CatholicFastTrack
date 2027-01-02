@@ -140,6 +140,7 @@ export function blogPostSchema(post: {
   title: string
   excerpt: string
   date: string
+  modifiedDate?: string
   image: string
 }): JsonLd {
   const url = absoluteUrl(`/blog/${post.slug}`)
@@ -151,7 +152,7 @@ export function blogPostSchema(post: {
       description: post.excerpt,
       image: absoluteUrl(post.image),
       datePublished: toIsoDate(post.date),
-      dateModified: toIsoDate(post.date),
+      dateModified: toIsoDate(post.modifiedDate ?? post.date),
       mainEntityOfPage: url,
       author: {
         '@type': 'Organization',
@@ -209,6 +210,141 @@ export function webPageSchema(opts: {
     breadcrumb([
       { name: 'Home', path: '/' },
       { name: opts.name, path: opts.path },
+    ]),
+  )
+}
+
+export function autophagyCalculatorSchema(): JsonLd {
+  const url = absoluteUrl('/autophagy-calculator')
+  return wrap(
+    {
+      '@type': 'WebApplication',
+      '@id': `${url}#calculator`,
+      name: 'Catholic Autophagy Fasting Calculator',
+      url,
+      applicationCategory: 'HealthApplication',
+      operatingSystem: 'Web',
+      isAccessibleForFree: true,
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+      description:
+        'Educational Catholic fasting and autophagy stage calculator estimating ketosis and cellular renewal windows paired with prayer intentions.',
+      publisher: { '@id': `${SITE_URL}/#organization` },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'Are the autophagy calculator estimates medical advice?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'No. The stages and timelines shown by the calculator are general educational estimates based on typical fasting physiology, not personalized medical advice. Always talk to your doctor before starting or changing a fasting routine.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How much do the calculator and Catholic FastTrack cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The autophagy calculator on catholicfasting.com is free with no signup, and Catholic FastTrack is free to download on iOS and Android.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How is Catholic FastTrack different from a regular fasting timer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Catholic FastTrack pairs your personalized autophagy timeline and schedule generator (12:12 to 20:4) with Catholic prayer intentions, hydration goals, and Lent and Friday rhythm.',
+          },
+        },
+      ],
+    },
+    breadcrumb([
+      { name: 'Home', path: '/' },
+      { name: 'Autophagy Calculator', path: '/autophagy-calculator' },
+    ]),
+  )
+}
+
+export function catholicFastingRulesSchema(): JsonLd {
+  const url = absoluteUrl('/catholic-fasting-rules')
+  return wrap(
+    {
+      '@type': 'Article',
+      '@id': `${url}#article`,
+      headline: 'Catholic Fasting Rules for Lent & Fridays (Plus How Autophagy Fits)',
+      description:
+        'Plain-English guide to Catholic Ash Wednesday, Good Friday, and Lenten Friday fasting and abstinence norms, exemptions, and how autophagy timelines fit alongside prayer.',
+      mainEntityOfPage: url,
+      image: `${SITE_URL}/images/hero-phones.png`,
+      datePublished: '2026-12-30',
+      dateModified: '2026-12-30',
+      author: { '@type': 'Organization', name: SITE_NAME },
+      publisher: {
+        '@type': 'Organization',
+        name: SITE_NAME,
+        logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png` },
+      },
+    },
+    breadcrumb([
+      { name: 'Home', path: '/' },
+      { name: 'Catholic Fasting Rules', path: '/catholic-fasting-rules' },
+    ]),
+  )
+}
+
+export function zeroAlternativeSchema(): JsonLd {
+  const url = absoluteUrl('/zero-alternative')
+  return wrap(
+    {
+      '@type': 'Article',
+      '@id': `${url}#article`,
+      headline: 'Catholic Alternative to the Zero Fasting App',
+      description:
+        'Fair comparison of Zero vs Catholic FastTrack, Decrease, and Catholic Fasting as of December 31, 2026 — uniting Catholic prayer intentions with personalized autophagy timelines.',
+      mainEntityOfPage: url,
+      image: `${SITE_URL}/images/hero-phones.png`,
+      datePublished: '2026-12-31',
+      dateModified: '2026-12-31',
+      author: { '@type': 'Organization', name: SITE_NAME },
+      publisher: {
+        '@type': 'Organization',
+        name: SITE_NAME,
+        logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png` },
+      },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'How does the cost compare between Zero and Catholic FastTrack?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "As of December 31, 2026, Zero's free tier tracks one rolling week of data, while Zero Plus costs $9.99/month or $89.99/year USD (with a 7-day free trial or $4.99 first-month intro for new subscribers). Catholic FastTrack is free to download on iOS and Android (with optional in-app purchases/subscriptions managed via Apple or Google), and its web Autophagy Calculator at /autophagy-calculator is free with zero signup. Decrease is also free to download and try.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can I switch from Zero to Catholic FastTrack for Lent and Friday abstinence?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. Because Zero lacks Catholic prayer intentions and the Lent, Ash Wednesday, Good Friday, and Friday abstinence rhythm, Catholic FastTrack lets you attach a Spiritual Intention to Lent, Friday, or custom 12:12-20:4 fasts and optionally sync with your device calendar.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is Catholic FastTrack medical advice or official Church teaching?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'No. Catholic FastTrack provides educational estimates only, not medical advice. Talk to a doctor before fasting, especially if you are pregnant, nursing, a minor, or managing a chronic illness. It is a personal companion and does not replace Church teaching or pastoral guidance.',
+          },
+        },
+      ],
+    },
+    breadcrumb([
+      { name: 'Home', path: '/' },
+      { name: 'Zero Fasting App Alternative', path: '/zero-alternative' },
     ]),
   )
 }

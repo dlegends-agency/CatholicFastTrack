@@ -4,14 +4,16 @@ import './Footer.css'
 
 const footerLinks = {
   app: [
+    { label: 'Autophagy Calculator', to: '/autophagy-calculator' },
     { label: 'Fasting Tracker', href: '/#features' },
-    { label: 'Autophagy Tracker', href: '/#day-guide' },
+    { label: 'Autophagy Timeline', href: '/#day-guide' },
     { label: 'Download App', href: '/#download' },
   ],
   explore: [
+    { label: 'Catholic Fasting Rules', to: '/catholic-fasting-rules' },
+    { label: 'Zero App Alternative', to: '/zero-alternative' },
     { label: 'Why Us', href: '/#why-us' },
     { label: 'FAQ', href: '/#faq' },
-    { label: 'Testimonials', href: '/#testimonials' },
     { label: 'Blog', to: '/blog' },
   ],
   support: [
@@ -56,7 +58,7 @@ export default function Footer() {
 
           <div className="footer-links">
             <div>
-              <h4>Get App</h4>
+              <p className="footer-col-title">Get App</p>
               <ul>
                 {footerLinks.app.map((link) => (
                   <li key={link.label}>
@@ -66,7 +68,7 @@ export default function Footer() {
               </ul>
             </div>
             <div>
-              <h4>Explore</h4>
+              <p className="footer-col-title">Explore</p>
               <ul>
                 {footerLinks.explore.map((link) => (
                   <li key={link.label}>
@@ -76,7 +78,7 @@ export default function Footer() {
               </ul>
             </div>
             <div>
-              <h4>Support</h4>
+              <p className="footer-col-title">Support</p>
               <ul>
                 {footerLinks.support.map((link) => (
                   <li key={link.label}>

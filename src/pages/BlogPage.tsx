@@ -18,7 +18,7 @@ export default function BlogPage() {
         jsonLd={blogIndexSchema()}
       />
       <Header />
-      <div className="legal-page">
+      <main className="legal-page">
         <section className="legal-hero">
           <div className="container">
             <h1>Blog</h1>
@@ -55,10 +55,13 @@ export default function BlogPage() {
           </div>
 
           <p className="legal-back blog-back">
+            <Link to="/autophagy-calculator">Try the Autophagy Calculator</Link> ·{' '}
+            <Link to="/catholic-fasting-rules">Catholic Fasting Rules</Link> ·{' '}
+            <Link to="/zero-alternative">Zero App Alternative</Link> ·{' '}
             <Link to="/">← Back to home</Link>
           </p>
         </section>
-      </div>
+      </main>
       <Footer />
     </>
   )

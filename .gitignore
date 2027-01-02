@@ -19,6 +19,7 @@ pnpm-debug.log*
 
 # Vercel CLI
 .vercel
+dist-ssr/
 
 # NOTE: dist/ is still tracked in this repo. It is a build artefact that is
 # rebuilt on deploy and has drifted from src/. Untracking it is left as a

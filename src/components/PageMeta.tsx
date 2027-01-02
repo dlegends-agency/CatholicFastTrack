@@ -67,9 +67,15 @@ export default function PageMeta({
     upsertMeta('property', 'og:title', title)
     upsertMeta('property', 'og:description', description)
     upsertMeta('property', 'og:url', canonical)
+    const isDefaultImage = !image || ogImage === DEFAULT_OG_IMAGE
     upsertMeta('property', 'og:image', ogImage)
-    upsertMeta('property', 'og:image:width', '1200')
-    upsertMeta('property', 'og:image:height', '630')
+    if (isDefaultImage) {
+      upsertMeta('property', 'og:image:width', '1024')
+      upsertMeta('property', 'og:image:height', '826')
+    } else {
+      upsertMeta('property', 'og:image:width', '1536')
+      upsertMeta('property', 'og:image:height', '1024')
+    }
     upsertMeta('property', 'og:locale', 'en_US')
 
     upsertMeta('name', 'twitter:card', 'summary_large_image')

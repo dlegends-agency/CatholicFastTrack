@@ -15,6 +15,24 @@ export const pageMeta = {
       'CatholicFastTrack – Catholic fasting tracker focused on autophagy. Track Lent, Fridays, and intentional fasts with personalized cellular healing timelines.',
     path: '/',
   },
+  autophagyCalculator: {
+    title: 'Catholic Autophagy Fasting Calculator | When Repair Starts',
+    description:
+      'Find out when autophagy starts with our educational calculator. As you pair your fast with prayer, see each fasting stage free on iOS and Android.',
+    path: '/autophagy-calculator',
+  },
+  catholicFastingRules: {
+    title: 'Catholic Fasting Rules for Lent, Fridays & Autophagy',
+    description:
+      'Ash Wednesday, Good Friday & Friday meatless rules plus autophagy timing. As you plan, keep your Lenten promise with calm peace. Not medical advice.',
+    path: '/catholic-fasting-rules',
+  },
+  zeroAlternative: {
+    title: 'Catholic Alternative to the Zero Fasting App | Catholic FastTrack',
+    description:
+      'As you compare Zero vs Catholic FastTrack for Lent and Fridays, picture keeping your vow with prayer intentions and autophagy timelines free on iOS and Android.',
+    path: '/zero-alternative',
+  },
   blog: {
     title: 'Catholic Fasting Blog | Catholic FastTrack',
     description:
@@ -44,6 +62,12 @@ export const pageMeta = {
     path: '/report-audit',
     noindex: true,
   },
+  notFound: {
+    title: 'Page Not Found | Catholic FastTrack',
+    description: 'The requested page could not be found on Catholic FastTrack.',
+    path: '/404',
+    noindex: true,
+  },
 } as const satisfies Record<string, PageMetaEntry>
 
 export const blogPageMeta: Record<
@@ -51,39 +75,39 @@ export const blogPageMeta: Record<
   { title: string; description: string; path: string }
 > = {
   'autophagy-during-lent': {
-    title: 'What Autophagy Means During Lent',
+    title: 'What Autophagy Means During Lent | Catholic FastTrack',
     description:
-      'How cellular renewal fits with Lenten fasting — and why seeing your healing window can deepen both body and prayer.',
+      'As you plan your Lenten fast, see when cellular renewal starts and keep your vow with calm prayer. Educational estimates, not medical advice.',
     path: '/blog/autophagy-during-lent',
   },
   'friday-fasting-rhythm': {
-    title: 'Building a Friday Fasting Rhythm',
+    title: 'Building a Friday Fasting Rhythm | Catholic FastTrack',
     description:
-      'Simple habits that help Catholics keep Friday abstinence and intermittent fasting without burnout.',
+      'As you prepare for Friday abstinence, build a repeatable fasting rhythm without burnout and keep your promise to God steady all year.',
     path: '/blog/friday-fasting-rhythm',
   },
   'prayer-intention-while-fasting': {
-    title: 'Prayer Intentions While You Fast',
+    title: 'Prayer Intentions While You Fast | Catholic FastTrack',
     description:
-      'Pair your fasting hours with a clear spiritual intention so the clock serves something greater than willpower alone.',
+      'As hunger rises, anchor your fast in a living prayer intention so your fasting clock serves grace rather than willpower alone.',
     path: '/blog/prayer-intention-while-fasting',
   },
   'reading-your-autophagy-timeline': {
-    title: 'How to Read Your Autophagy Timeline',
+    title: 'How to Read Your Autophagy Timeline | Catholic FastTrack',
     description:
-      'A calm walkthrough of what the tracker shows — from early fasting to peak cellular cleanup estimates.',
+      'Walk through the 0–48h autophagy stages step by step so you read your timeline with calm clarity, not perfectionism. Not medical advice.',
     path: '/blog/reading-your-autophagy-timeline',
   },
   'water-rest-during-fast': {
-    title: 'Water, Rest, and Gentle Movement During a Fast',
+    title: 'Water, Rest, and Gentle Movement During a Fast | Catholic FastTrack',
     description:
-      'Practical ways to care for your body while you fast — so sacrifice stays sustainable and peace stays intact.',
+      'Care for your body with steady hydration and rest so you finish your fast in peace. Wisdom and safety notes inside; not medical advice.',
     path: '/blog/water-rest-during-fast',
   },
   'offering-your-fast': {
-    title: 'Offering Your Fast: From Timer to Sacrifice',
+    title: 'Offering Your Fast: From Timer to Sacrifice | Catholic FastTrack',
     description:
-      'How to turn tracked fasting hours into a conscious gift — united with Christ and offered for love.',
+      'Turn tracked fasting hours into a quiet sacrifice united with Christ. Claim steady peace when you fast for love, not guilt.',
     path: '/blog/offering-your-fast',
   },
 }

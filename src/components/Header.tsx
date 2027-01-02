@@ -4,9 +4,9 @@ import { useTheme } from '../context/ThemeContext'
 import './Header.css'
 
 const navLinks = [
+  { label: 'Calculator', to: '/autophagy-calculator' },
+  { label: 'Fasting Rules', to: '/catholic-fasting-rules' },
   { label: 'Features', href: '/#features' },
-  { label: 'Autophagy', href: '/#day-guide' },
-  { label: 'Why Us', href: '/#why-us' },
   { label: 'FAQ', href: '/#faq' },
   { label: 'Blog', to: '/blog' },
   { label: 'Contact', to: '/contact' },
