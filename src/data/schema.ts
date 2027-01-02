@@ -140,6 +140,7 @@ export function blogPostSchema(post: {
   title: string
   excerpt: string
   date: string
+  modifiedDate?: string
   image: string
 }): JsonLd {
   const url = absoluteUrl(`/blog/${post.slug}`)
@@ -151,7 +152,7 @@ export function blogPostSchema(post: {
       description: post.excerpt,
       image: absoluteUrl(post.image),
       datePublished: toIsoDate(post.date),
-      dateModified: toIsoDate(post.date),
+      dateModified: toIsoDate(post.modifiedDate ?? post.date),
       mainEntityOfPage: url,
       author: {
         '@type': 'Organization',

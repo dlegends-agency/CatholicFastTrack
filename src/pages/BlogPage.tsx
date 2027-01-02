@@ -18,7 +18,7 @@ export default function BlogPage() {
         jsonLd={blogIndexSchema()}
       />
       <Header />
-      <div className="legal-page">
+      <main className="legal-page">
         <section className="legal-hero">
           <div className="container">
             <h1>Blog</h1>
@@ -61,7 +61,7 @@ export default function BlogPage() {
             <Link to="/">← Back to home</Link>
           </p>
         </section>
-      </div>
+      </main>
       <Footer />
     </>
   )

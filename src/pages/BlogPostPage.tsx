@@ -3,12 +3,59 @@ import { Link, useParams } from 'react-router-dom'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
 import PageMeta from '../components/PageMeta'
-import { getBlogPost, getRelatedPosts } from '../data/blogPosts'
+import StoreBadges from '../components/StoreBadges'
+import {
+  getBlogPost,
+  getRelatedPosts,
+  type BlogBlock,
+  type TextRun,
+} from '../data/blogPosts'
 import { blogPageMeta, pageMeta } from '../data/pageMeta'
 import { blogPostSchema } from '../data/schema'
 import './LegalPage.css'
 import './BlogPage.css'
 import './BlogPostPage.css'
+
+function renderRuns(runs: TextRun[]) {
+  return runs.map((run, idx) => {
+    if (typeof run === 'string') return run
+    if ('ec' in run) {
+      return (
+        <em key={idx} className="ec">
+          {run.ec}
+        </em>
+      )
+    }
+    if ('strong' in run) {
+      return <strong key={idx}>{run.strong}</strong>
+    }
+    return (
+      <Link key={idx} to={run.link.to}>
+        {run.link.label}
+      </Link>
+    )
+  })
+}
+
+function renderBlock(block: BlogBlock, idx: number) {
+  if (block.type === 'bang') {
+    return (
+      <p key={idx} className="blog-bang">
+        {block.text}
+      </p>
+    )
+  }
+  if (block.type === 'ul') {
+    return (
+      <ul key={idx} className="blog-list">
+        {block.items.map((item, itemIdx) => (
+          <li key={itemIdx}>{renderRuns(item)}</li>
+        ))}
+      </ul>
+    )
+  }
+  return <p key={idx}>{renderRuns(block.runs)}</p>
+}
 
 export default function BlogPostPage() {
   const { slug } = useParams<{ slug: string }>()
@@ -29,7 +76,7 @@ export default function BlogPostPage() {
           noindex
         />
         <Header />
-        <div className="legal-page">
+        <main className="legal-page">
           <section className="legal-hero">
             <div className="container">
               <h1>Post not found</h1>
@@ -45,7 +92,7 @@ export default function BlogPostPage() {
               <Link to="/blog">← Back to blog</Link>
             </p>
           </section>
-        </div>
+        </main>
         <Footer />
       </>
     )
@@ -63,7 +110,8 @@ export default function BlogPostPage() {
         jsonLd={blogPostSchema(post)}
       />
       <Header />
-      <article className="legal-page blog-post-page">
+      <main>
+        <article className="legal-page blog-post-page">
         <section className="blog-post-hero">
           <div className="container blog-post-hero-inner">
             <Link to="/blog" className="blog-post-kicker">
@@ -72,7 +120,8 @@ export default function BlogPostPage() {
             <span className="blog-post-category">{post.category}</span>
             <h1>{post.title}</h1>
             <p className="blog-post-date">
-              <time dateTime={post.date}>{post.date}</time>
+              Published <time dateTime={post.date}>{post.date}</time> · Updated{' '}
+              <time dateTime={post.modifiedDate}>{post.modifiedDate}</time>
             </p>
           </div>
         </section>
@@ -85,10 +134,38 @@ export default function BlogPostPage() {
               className="blog-post-cover"
             />
 
+            <p className="blog-snippet">{post.leadAnswer}</p>
+
             <div className="blog-post-body">
-              {post.content.map((paragraph) => (
-                <p key={paragraph.slice(0, 32)}>{paragraph}</p>
+              {post.sections.map((section, sIdx) => (
+                <div key={sIdx}>
+                  {section.heading && <h2>{section.heading}</h2>}
+                  {section.blocks.map((block, bIdx) => renderBlock(block, bIdx))}
+                </div>
               ))}
+            </div>
+
+            <div className="blog-disclaimer" role="note" aria-label="Medical and Church disclaimer">
+              <strong>Educational &amp; Spiritual Disclaimer:</strong> Autophagy timelines and
+              fasting guides are educational estimates only, not medical advice. Talk to your
+              doctor before fasting, especially if you are pregnant, nursing, a minor, or
+              managing any health condition or medication. Catholic FastTrack is a personal
+              companion and does not replace Catholic Church teaching, diocesan norms, or
+              pastoral guidance.
+            </div>
+
+            <div className="blog-cta-box">
+              <h2>Fast With Prayer and Clarity</h2>
+              <p>
+                Download Catholic FastTrack free on iOS and Android, or preview your window
+                first in the web Autophagy Calculator — no account needed.
+              </p>
+              <StoreBadges />
+              <div className="blog-cta-links">
+                <Link to="/autophagy-calculator">Try the Free Autophagy Calculator</Link>
+                <Link to="/catholic-fasting-rules">Catholic Fasting Rules for Lent &amp; Fridays</Link>
+                <Link to="/zero-alternative">Catholic Alternative to Zero</Link>
+              </div>
             </div>
 
             {related.length > 0 && (
@@ -115,11 +192,13 @@ export default function BlogPostPage() {
             <p className="legal-back blog-back">
               <Link to="/autophagy-calculator">Estimate your autophagy window</Link> ·{' '}
               <Link to="/catholic-fasting-rules">Catholic Fasting Rules</Link> ·{' '}
+              <Link to="/zero-alternative">Zero App Alternative</Link> ·{' '}
               <Link to="/blog">← Back to blog</Link>
             </p>
           </div>
         </section>
       </article>
+      </main>
       <Footer />
     </>
   )

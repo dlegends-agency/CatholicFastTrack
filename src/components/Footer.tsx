@@ -58,7 +58,7 @@ export default function Footer() {
 
           <div className="footer-links">
             <div>
-              <h4>Get App</h4>
+              <p className="footer-col-title">Get App</p>
               <ul>
                 {footerLinks.app.map((link) => (
                   <li key={link.label}>
@@ -68,7 +68,7 @@ export default function Footer() {
               </ul>
             </div>
             <div>
-              <h4>Explore</h4>
+              <p className="footer-col-title">Explore</p>
               <ul>
                 {footerLinks.explore.map((link) => (
                   <li key={link.label}>
@@ -78,7 +78,7 @@ export default function Footer() {
               </ul>
             </div>
             <div>
-              <h4>Support</h4>
+              <p className="footer-col-title">Support</p>
               <ul>
                 {footerLinks.support.map((link) => (
                   <li key={link.label}>
